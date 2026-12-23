@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sourdonmanon.github.io/Sourdon-Manon/sitemap.xml
